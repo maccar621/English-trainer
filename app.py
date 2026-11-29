@@ -104,7 +104,7 @@ with st.sidebar:
     )
     
     st.divider()
-    st.subheader("📂 Cargar tus propias frases")
+    st.subheader("📂 Crea tus propias 8 frases cortas en un archivo Notas y cargalo")
     archivo_subido = st.file_uploader("Sube un archivo .txt", type=["txt"])
     if archivo_subido is not None:
         contenido = archivo_subido.read().decode("utf-8")
